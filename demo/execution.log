@@ -1,0 +1,9 @@
+{
+  "active_region": "secondary",
+  "audit": [
+    "approved failover"
+  ],
+  "lost_unreplicated_keys": 1,
+  "recovered_order": "confirmed",
+  "unapproved_failover": false
+}
